@@ -1,0 +1,9 @@
+so what is TF? 
+term frequency- it would match a 
+TF-IDF = Term Frequency * Inverse Document Frequency := How important a document might be for a given term.
+TF-IDF is the property of a document relative to a term OR
+TF-IDF measures a term's importance to a document (within a collection of documents)
+
+THEN THERE IS BM-IDF:
+- it is to be implemented firstly.
+
